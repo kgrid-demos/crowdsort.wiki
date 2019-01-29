@@ -17,5 +17,4 @@
 -----------
 
 - [Knowledge Grid Website](https://kgrid.org/)
-
 - [CrowdSort Deployment](https://crowdsort.herokuapp.com/)
