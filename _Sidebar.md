@@ -1,6 +1,6 @@
 - [[Project Overview]]
 - [[Setting up a development environment]]
-     - [[Package Requirements]]
+     - [[]]
 - [[Data Acquisition]]
      - [[Participant Requirements]]
      - [[Research Session Protocol]]
