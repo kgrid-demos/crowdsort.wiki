@@ -1,0 +1,1 @@
+![kgrid logo](/images/kg_logo.png)
