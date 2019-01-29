@@ -23,4 +23,4 @@ The ultimate, long-term goal is to create a reliable, valid, open source softwar
 ## For Developers
 * [Project Overview](https://github.com/kgrid-demos/crowdsort/wiki/Project-Overview)
 * [Setting up a development environment](https://github.com/kgrid-demos/crowdsort/wiki/Setting-up-a-development-environment)
- * [Package Requirements](https://github.com/kgrid-demos/crowdsort/wiki/Setting-up-a-development-environment/Package_Requirements)
+ * [Package Requirements](https://github.com/kgrid-demos/crowdsort/wiki/Setting-up-a-development-environment#package-requirements)
