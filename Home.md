@@ -25,7 +25,7 @@ The ultimate, long-term goal is to create a reliable, valid, open source softwar
 * [Setting up a development environment](https://github.com/kgrid-demos/crowdsort/wiki/Setting-up-a-development-environment)
   * [Package Requirements](https://github.com/kgrid-demos/crowdsort/wiki/Setting-up-a-development-environment#package-requirements)
 * [Data Acquisition](https://github.com/kgrid-demos/crowdsort/wiki/Data-Acquisition)
-  * [Participant Requirements](https://github.com/kgrid-demos/crowdsort/wiki/Data-Acquisition#participation-requirements)
+  * [Participant Requirements](https://github.com/kgrid-demos/crowdsort/wiki/Data-Acquisition#participant-requirements)
   * [Research Session Protocol](https://github.com/kgrid-demos/crowdsort/wiki/Data-Acquisition#research-session-protocol)
   * [Scheduling Software](https://github.com/kgrid-demos/crowdsort/wiki/Data-Acquisition#scheduling-software)
 * [Data Analysis](https://github.com/kgrid-demos/crowdsort/wiki/Data-Analysis)
