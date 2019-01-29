@@ -1,6 +1,6 @@
 - [[Project Overview]]
 - [[Setting up a development environment]]
-     - [[]]
+     - [[[Package Requirements](https://github.com/kgrid-demos/crowdsort/wiki/Setting-up-a-development-environment#package-requirements)]]
 - [[Data Acquisition]]
      - [[Participant Requirements]]
      - [[Research Session Protocol]]
