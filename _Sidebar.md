@@ -7,8 +7,8 @@
      - [Scheduling Software](https://github.com/kgrid-demos/crowdsort/wiki/Data-Acquisition#scheduling-software)
 - [[Data Analysis]]
      - [Bradley-Terry Model](https://github.com/kgrid-demos/crowdsort/wiki/Data-Analysis#bradley-terry-model)
-     - [Statistical Software](https://github.com/kgrid-demos/crowdsort/wiki/Data-Analysis#Statistical-Software)
-     - [Input and Results](https://github.com/kgrid-demos/crowdsort/wiki/Data-Analysis#Input-and-Results)
+     - [Statistical Software](https://github.com/kgrid-demos/crowdsort/wiki/Data-Analysis#statistical-software)
+     - [Input and Results](https://github.com/kgrid-demos/crowdsort/wiki/Data-Analysis#input-and-results)
 - [[Future Implementation]]
 - [[Bug Reports and Contributing]]
 - [[Feedback on this documentation]]
