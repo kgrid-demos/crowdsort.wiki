@@ -10,8 +10,8 @@ Expert pharmacist participants will engage in an hour-long live session web conf
 
 
 ### Scheduling Software
-*[Doodle](https://doodle.com/) for participants to sign up for 1-hour long remote session
-*[BlueJeans](https://www.bluejeans.com/) for participants to enter a live web conference call session
+* [Doodle](https://doodle.com/) for participants to sign up for 1-hour long remote session
+* [BlueJeans](https://www.bluejeans.com/) for participants to enter a live web conference call session
 
 
 ___
