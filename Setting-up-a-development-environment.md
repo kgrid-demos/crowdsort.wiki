@@ -1,7 +1,5 @@
 # Setting up a Development Environment
 
-### Package Requirements
-
 ### Working Locally 
 
 Installing the following modules will assist with working and testing the application locally. 
