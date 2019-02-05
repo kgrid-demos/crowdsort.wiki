@@ -8,4 +8,4 @@
 
 
 ### Bradley-Terry Model
-
+* [BradleyTerry2](https://github.com/hturner/BradleyTerry2)

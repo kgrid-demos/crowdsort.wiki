@@ -2,7 +2,10 @@
 
 ### Participant Requirements
 
+Participants of this study must be a licensed pharmacist currently in practice and must be doing primarily patient focused work in the in-patient or community setting. 
+
 ### Research Session Protocol
+
 
 ### Scheduling Software
 
