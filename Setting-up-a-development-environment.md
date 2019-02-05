@@ -4,7 +4,7 @@
 
 # Testing and Working Locally 
 
-Installing the following modules will assist with working and testing the application on your local environment. 
+Installing the following modules will assist with working and testing the application locally. 
 
 ```
 // Web framework for node.js
