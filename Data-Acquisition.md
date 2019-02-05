@@ -2,12 +2,16 @@
 
 ### Participant Requirements
 
-Participants of this study must be a licensed pharmacist currently in practice and must be doing primarily patient focused work in the in-patient or community setting. 
+We used non-random “snowball sampling” to recruit 25 pharmacists practicing in Southeastern Michigan into this study. Each pharmacist is licensed in Michigan AND has a minimum of 3 years practice experience in an inpatient, ambulatory care, or outpatient setting AND is currently in practice. 
 
 ### Research Session Protocol
 
+Expert pharmacist participants will engage in an hour-long live session web conference call using [BlueJeans](https://www.bluejeans.com/) and will be briefly oriented to the simple user interface of the CrowdSort web application. Participants will be asked to perform 210 pair-wise comparisons using the application. This procedure will take about an hour for each participant. A Mastercard gift card with a modest amount of money will be provided to each participant as compensation for their time and attention. 
+
 
 ### Scheduling Software
+*[Doodle](https://doodle.com/) for participants to sign up for 1-hour long remote session
+*[BlueJeans](https://www.bluejeans.com/) for participants to enter a live web conference call session
 
 
 ___
