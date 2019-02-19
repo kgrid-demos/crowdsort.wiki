@@ -3,12 +3,10 @@
 ### Statistical Software
 * [R](https://www.r-project.org/)
 * [RStudio](https://www.rstudio.com/) 
-
-### Input and Results
-
+* [BradleyTerry2 Github Repository](https://github.com/hturner/BradleyTerry2)
 
 ### Bradley-Terry Model
-* [BradleyTerry2](https://github.com/hturner/BradleyTerry2)
+
 
 ### Time Analysis
 * Total Duration
@@ -16,4 +14,3 @@
 * For each individual, list pairs which took 3x-5x longer to consider
 
 ### Goodness of Fit
-* 
