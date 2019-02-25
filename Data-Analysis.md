@@ -10,13 +10,13 @@ Excel was used to aggregate our participant data, perform the necessary transfor
 
 To generate the coefficients:
 ```
-drugModel <- BTm(cbind(win1, win2), drug1, drug2, ~ drug, id = "drug", data = input)
+> drugModel <- BTm(cbind(win1, win2), drug1, drug2, ~ drug, id = "drug", data = input)
 ```
 
 To view the results:
 
 ```
-drugModel
+> drugModel
 ``` 
 
 ### Time Analysis
