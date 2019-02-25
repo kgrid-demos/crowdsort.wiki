@@ -8,13 +8,15 @@
 ### Bradley-Terry Model
 Excel was used to aggregate our participant data, perform the necessary transformations and counts, and generate the tables needed for the BT Model. These tables were saved as individual excel files and imported into RStudio.
 
+To generate the coefficients:
+```
+drugModel <- BTm(cbind(win1, win2), drug1, drug2, ~ drug, id = "drug", data = input)
 ```
 
+To view the results:
+
 ```
-
-
-```
-
+drugModel
 ``` 
 
 ### Time Analysis
