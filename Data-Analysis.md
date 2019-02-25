@@ -6,7 +6,14 @@
 * [BradleyTerry2 Github Repository](https://github.com/hturner/BradleyTerry2)
 
 ### Bradley-Terry Model
-Excel was used to aggregate our participant data, perform the necessary transformations and counts, and generate the tables needed for the BT Model. These tables were saved as individual excel files and imported into RStudio.
+Excel was used to aggregate our participant data, perform the necessary transformations and counts, and generate the tables needed for the BT Model. These tables were saved as individual excel files (drugData.xlsx and comparisonData.xlsx) and imported into RStudio.
+
+Apply equal levels to the drug columns (to avoid receiving an error from the BradleyTerry package):
+```
+> levels(drugData.xlsx$drug1) <- c(...) 
+> levels(drugData.xlsx$drug1) <- c(...) 
+```
+
 
 To generate the coefficients:
 ```
