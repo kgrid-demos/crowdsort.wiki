@@ -10,21 +10,33 @@ Excel was used to aggregate our participant data, perform the necessary transfor
 
 Apply equal levels to the drug columns (to avoid receiving an error from the BradleyTerry package):
 ```
-> levels(drugData.xlsx$drug1) <- c(...) 
-> levels(drugData.xlsx$drug1) <- c(...) 
+> levels(drugData.xlsx$drug1) <- c("Alprazolam", "Amitriptyline", "Amlodipine", "Amoxicillin", "Apixaban", "Aspirin", "Azithromycin", "Ciprofloxacin", "Citalopram", "Clonazepam", "Glyburide", "Ibuprofen", "Liraglutide", "Lisinopril", "Lorazepam", "Losartan", "Metformin", "Naproxen", "Rivaroxaban", "Sertraline", "Warfarin") 
+```
+```
+> levels(drugData.xlsx$drug1) <- c("Alprazolam", "Amitriptyline", "Amlodipine", "Amoxicillin", "Apixaban", "Aspirin", "Azithromycin", "Ciprofloxacin", "Citalopram", "Clonazepam", "Glyburide", "Ibuprofen", "Liraglutide", "Lisinopril", "Lorazepam", "Losartan", "Metformin", "Naproxen", "Rivaroxaban", "Sertraline", "Warfarin") 
 ```
 
-
-To generate the coefficients:
+Run the model package and generate coefficients:
 ```
 > drugModel <- BTm(cbind(win1, win2), drug1, drug2, ~ drug, id = "drug", data = input)
 ```
 
-To view the results:
+View the results:
 
 ```
 > drugModel
 ``` 
+
+Plot the results:
+```
+> BTabilities(drugModel)
+> library("qvcalc")
+> drugs.qv <- qvcalc(BTabilities(drugModel))
+```
+> plot(drugs.qv, levelNames = c("Alprazolam", "Amitriptyline", "Amlodipine", "Amoxicillin", "Apixaban", "Aspirin", "Azithromycin", "Ciprofloxacin", "Citalopram", "Clonazepam", "Glyburide", "Ibuprofen", "Liraglutide", "Lisinopril", "Lorazepam", "Losartan","Metformin", "Naproxen", "Rivaroxaban", "Sertraline", "Warfarin"))
+```
+
+
 
 ### Time Analysis
 * Total Duration
