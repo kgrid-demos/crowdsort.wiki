@@ -13,7 +13,7 @@ Apply equal levels to the drug columns (to avoid receiving an error from the Bra
 > levels(drugData.xlsx$drug1) <- c("Alprazolam", "Amitriptyline", "Amlodipine", "Amoxicillin", "Apixaban", "Aspirin", "Azithromycin", "Ciprofloxacin", "Citalopram", "Clonazepam", "Glyburide", "Ibuprofen", "Liraglutide", "Lisinopril", "Lorazepam", "Losartan", "Metformin", "Naproxen", "Rivaroxaban", "Sertraline", "Warfarin") 
 ```
 ```
-> levels(drugData.xlsx$drug1) <- c("Alprazolam", "Amitriptyline", "Amlodipine", "Amoxicillin", "Apixaban", "Aspirin", "Azithromycin", "Ciprofloxacin", "Citalopram", "Clonazepam", "Glyburide", "Ibuprofen", "Liraglutide", "Lisinopril", "Lorazepam", "Losartan", "Metformin", "Naproxen", "Rivaroxaban", "Sertraline", "Warfarin") 
+> levels(drugData.xlsx$drug2) <- c("Alprazolam", "Amitriptyline", "Amlodipine", "Amoxicillin", "Apixaban", "Aspirin", "Azithromycin", "Ciprofloxacin", "Citalopram", "Clonazepam", "Glyburide", "Ibuprofen", "Liraglutide", "Lisinopril", "Lorazepam", "Losartan", "Metformin", "Naproxen", "Rivaroxaban", "Sertraline", "Warfarin") 
 ```
 
 Run the model package and generate coefficients:
