@@ -33,6 +33,7 @@ Plot the results:
 > library("qvcalc")
 > drugs.qv <- qvcalc(BTabilities(drugModel))
 ```
+```
 > plot(drugs.qv, levelNames = c("Alprazolam", "Amitriptyline", "Amlodipine", "Amoxicillin", "Apixaban", "Aspirin", "Azithromycin", "Ciprofloxacin", "Citalopram", "Clonazepam", "Glyburide", "Ibuprofen", "Liraglutide", "Lisinopril", "Lorazepam", "Losartan","Metformin", "Naproxen", "Rivaroxaban", "Sertraline", "Warfarin"))
 ```
 
