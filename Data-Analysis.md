@@ -6,7 +6,7 @@
 * [BradleyTerry2 Github Repository](https://github.com/hturner/BradleyTerry2)
 
 ### Bradley-Terry Model
-Excel was used to aggregate our participant data, perform the necessary transformations and counts, and generate the tables needed for the BT Model. These tables were saved as individual excel files (drugData.xlsx and comparisonData.xlsx) and imported into RStudio.
+Excel was used to aggregate our participant data, perform the necessary transformations and counts, and generate the tables needed for the BT Model. These tables were saved as individual excel files (drugData.xlsx and categoryData.xlsx) and imported into RStudio.
 
 Apply equal levels to the drug columns (to avoid receiving an error from the BradleyTerry package):
 ```
@@ -37,6 +37,14 @@ Plot the results:
 > plot(drugs.qv, levelNames = c("Alprazolam", "Amitriptyline", "Amlodipine", "Amoxicillin", "Apixaban", "Aspirin", "Azithromycin", "Ciprofloxacin", "Citalopram", "Clonazepam", "Glyburide", "Ibuprofen", "Liraglutide", "Lisinopril", "Lorazepam", "Losartan","Metformin", "Naproxen", "Rivaroxaban", "Sertraline", "Warfarin"))
 ```
 
+
+For comparison by drug class:
+```
+> levels(categoryData.xlsx$category1) <- c("Anticoagulant", "Antidepressant", "Benzodiazepine", "Antibiotic", "Antidiabetic", "Antihypertensive", "NSAID") 
+```
+```
+> levels(categoryData.xlsx$category2) <- c("Anticoagulant", "Antidepressant", "Benzodiazepine", "Antibiotic", "Antidiabetic", "Antihypertensive", "NSAID") 
+```
 
 
 ### Time Analysis
