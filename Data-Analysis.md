@@ -37,6 +37,17 @@ Plot the results:
 > plot(drugs.qv, levelNames = c("Alprazolam", "Amitriptyline", "Amlodipine", "Amoxicillin", "Apixaban", "Aspirin", "Azithromycin", "Ciprofloxacin", "Citalopram", "Clonazepam", "Glyburide", "Ibuprofen", "Liraglutide", "Lisinopril", "Lorazepam", "Losartan","Metformin", "Naproxen", "Rivaroxaban", "Sertraline", "Warfarin"))
 ```
 
+Customizing the R-generated Plot:
+Create a list of all 21 drug options:
+```
+> list <- c("Alprazolam", "Amitriptyline", "Amlodipine", "Amoxicillin", "Apixaban", "Aspirin", "Azithromycin", "Ciprofloxacin", "Citalopram", "Clonazepam", "Glyburide", "Ibuprofen", "Liraglutide", "Lisinopril", "Lorazepam", "Losartan","Metformin", "Naproxen", "Rivaroxaban", "Sertraline", "Warfarin")
+```
+Set this list as the x-axis labels
+```
+
+```
+
+* * *
 
 For comparison by drug class:
 ```
