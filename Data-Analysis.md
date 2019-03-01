@@ -18,7 +18,7 @@ Apply equal levels to the drug columns (to avoid receiving an error from the Bra
 
 Run the model package and generate coefficients:
 ```
-> drugModel <- BTm(cbind(win1, win2), drug1, drug2, ~ drug, id = "drug", data = input)
+> drugModel <- BTm(cbind(win1, win2), drug1, drug2, ~ drug, id = "drug", data = <file_name>)
 ```
 
 View the results:
