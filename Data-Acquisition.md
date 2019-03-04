@@ -6,7 +6,7 @@ We used non-random “snowball sampling” to recruit 25 pharmacists practicing 
 
 ### Research Session Protocol
 
-Expert pharmacist participants will engage in an hour-long live session web conference call using [BlueJeans](https://www.bluejeans.com/) and will be briefly oriented to the simple user interface of the CrowdSort web application. Participants will be asked to perform 210 pair-wise comparisons using the application. This procedure will take about an hour for each participant. A Mastercard gift card with a modest amount of money will be provided to each participant as compensation for their time and attention. 
+Expert pharmacist participants engaged in an hour-long live session web conference call using [BlueJeans](https://www.bluejeans.com/) and were briefly oriented to the simple user interface of the CrowdSort web application. Participants were asked to perform 210 pair-wise comparisons using the application. This procedure took about an hour for each participant. A Mastercard gift card with a modest amount of money was provided to each participant as compensation for their time and attention. 
 
 
 ### Scheduling Software
