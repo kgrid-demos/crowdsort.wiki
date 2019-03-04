@@ -60,7 +60,7 @@ For comparison by drug class:
 
 ### Time Analysis
 * Total Duration
-* Average Time per Choice
-* For each individual, list pairs which took 3x-5x longer to consider
+* Average Time between each Choice
+* For each individual, list pair(s) in which time elapsed between choices were over 3x-5x the standard deviation 
 
 ### Goodness of Fit
